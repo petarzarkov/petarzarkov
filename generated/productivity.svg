@@ -140,80 +140,80 @@
       <g transform="translate(20, 0)">
         
       
-        <path d="M 240 103 L 240 85 A 85 85 0 0 1 304.2330980350888 114.33035731375067 L 290.6307949217759 126.11922282377995 A 67 67 0 0 0 240 103 Z" fill="#fbbf24" stroke="#0d1117" stroke-width="2"
+        <path d="M 240 103 L 240 85 A 85 85 0 0 1 303.7341984438241 113.75987243325946 L 290.23754465572017 125.66954650621628 A 67 67 0 0 0 240 103 Z" fill="#fbbf24" stroke="#0d1117" stroke-width="2"
               class="slice-anim" style="animation-delay: 0s">
-          <title>Monday: 772</title>
+          <title>Monday: 812</title>
         </path>
       
-        <path d="M 290.6307949217759 126.11922282377995 L 304.2330980350888 114.33035731375067 A 85 85 0 0 1 322.28197715754095 191.32313848958248 L 304.8575584653558 186.80765033884737 A 67 67 0 0 0 290.6307949217759 126.11922282377995 Z" fill="#34d399" stroke="#0d1117" stroke-width="2"
+        <path d="M 290.23754465572017 125.66954650621628 L 303.7341984438241 113.75987243325946 A 85 85 0 0 1 321.993583084237 192.40652434020768 L 304.6302360781633 187.6616133034578 A 67 67 0 0 0 290.23754465572017 125.66954650621628 Z" fill="#34d399" stroke="#0d1117" stroke-width="2"
               class="slice-anim" style="animation-delay: 0.05s">
-          <title>Tuesday: 872</title>
+          <title>Tuesday: 948</title>
         </path>
       
-        <path d="M 304.8575584653558 186.80765033884737 L 322.28197715754095 191.32313848958248 A 85 85 0 0 1 285.2598019083667 241.94824758960715 L 275.67537326894785 226.7121481000433 A 67 67 0 0 0 304.8575584653558 186.80765033884737 Z" fill="#60a5fa" stroke="#0d1117" stroke-width="2"
+        <path d="M 304.6302360781633 187.6616133034578 L 321.993583084237 192.40652434020768 A 85 85 0 0 1 281.07032651379615 244.4192735791621 L 272.37308089910994 228.65989799769247 A 67 67 0 0 0 304.6302360781633 187.6616133034578 Z" fill="#60a5fa" stroke="#0d1117" stroke-width="2"
               class="slice-anim" style="animation-delay: 0.1s">
-          <title>Wednesday: 681</title>
+          <title>Wednesday: 766</title>
         </path>
       
-        <path d="M 275.67537326894785 226.7121481000433 L 285.2598019083667 241.94824758960715 A 85 85 0 0 1 221.93404516253935 253.05793927019158 L 225.75977677517807 235.46919918944513 A 67 67 0 0 0 275.67537326894785 226.7121481000433 Z" fill="#818cf8" stroke="#0d1117" stroke-width="2"
+        <path d="M 272.37308089910994 228.65989799769247 L 281.07032651379615 244.4192735791621 A 85 85 0 0 1 209.79157420163722 249.45093461240597 L 216.1886526059964 232.62603081213177 A 67 67 0 0 0 272.37308089910994 228.65989799769247 Z" fill="#818cf8" stroke="#0d1117" stroke-width="2"
               class="slice-anim" style="animation-delay: 0.15000000000000002s">
-          <title>Thursday: 699</title>
+          <title>Thursday: 831</title>
         </path>
       
-        <path d="M 225.75977677517807 235.46919918944513 L 221.93404516253935 253.05793927019158 A 85 85 0 0 1 163.1766709480352 206.37548780942382 L 179.44514062962776 198.67244333213407 A 67 67 0 0 0 225.75977677517807 235.46919918944513 Z" fill="#a78bfa" stroke="#0d1117" stroke-width="2"
+        <path d="M 216.1886526059964 232.62603081213177 L 209.79157420163722 249.45093461240597 A 85 85 0 0 1 159.45583395999773 197.15947931976135 L 176.5122455919982 191.40806016969424 A 67 67 0 0 0 216.1886526059964 232.62603081213177 Z" fill="#a78bfa" stroke="#0d1117" stroke-width="2"
               class="slice-anim" style="animation-delay: 0.2s">
-          <title>Friday: 824</title>
+          <title>Friday: 845</title>
         </path>
       
-        <path d="M 179.44514062962776 198.67244333213407 L 163.1766709480352 206.37548780942382 A 85 85 0 0 1 176.3260913402298 113.6916226837672 L 189.80997787994585 125.6157496448518 A 67 67 0 0 0 179.44514062962776 198.67244333213407 Z" fill="#fb7185" stroke="#0d1117" stroke-width="2"
+        <path d="M 176.5122455919982 191.40806016969424 L 159.45583395999773 197.15947931976135 A 85 85 0 0 1 179.16312195211566 110.63777068381907 L 192.04622553872647 123.20859571548093 A 67 67 0 0 0 176.5122455919982 191.40806016969424 Z" fill="#fb7185" stroke="#0d1117" stroke-width="2"
               class="slice-anim" style="animation-delay: 0.25s">
-          <title>Saturday: 1051</title>
+          <title>Saturday: 1052</title>
         </path>
       
-        <path d="M 189.80997787994585 125.6157496448518 L 176.3260913402298 113.6916226837672 A 85 85 0 0 1 239.99999999999997 85 L 240 103 A 67 67 0 0 0 189.80997787994585 125.6157496448518 Z" fill="#f472b6" stroke="#0d1117" stroke-width="2"
+        <path d="M 192.04622553872647 123.20859571548093 L 179.16312195211566 110.63777068381907 A 85 85 0 0 1 239.99999999999997 85 L 240 103 A 67 67 0 0 0 192.04622553872647 123.20859571548093 Z" fill="#f472b6" stroke="#0d1117" stroke-width="2"
               class="slice-anim" style="animation-delay: 0.30000000000000004s">
-          <title>Sunday: 763</title>
+          <title>Sunday: 764</title>
         </path>
       
       
-      <text x="240" y="165" text-anchor="middle" class="chart-value">5,662</text>
+      <text x="240" y="165" text-anchor="middle" class="chart-value">6,018</text>
       <text x="240" y="185" text-anchor="middle" class="chart-sub">Contributions</text>
     
       
         <g transform="translate(30, 280)">
           <rect width="10" height="10" rx="3" fill="#fbbf24" />
           <text x="16" y="9" class="legend-key">Monday</text>
-          <text x="105" y="9" text-anchor="end" class="legend-val">14%</text>
+          <text x="105" y="9" text-anchor="end" class="legend-val">13%</text>
         </g>
       
         <g transform="translate(155, 280)">
           <rect width="10" height="10" rx="3" fill="#34d399" />
           <text x="16" y="9" class="legend-key">Tuesday</text>
-          <text x="105" y="9" text-anchor="end" class="legend-val">15%</text>
+          <text x="105" y="9" text-anchor="end" class="legend-val">16%</text>
         </g>
       
         <g transform="translate(30, 300)">
           <rect width="10" height="10" rx="3" fill="#60a5fa" />
           <text x="16" y="9" class="legend-key">Wednesday</text>
-          <text x="105" y="9" text-anchor="end" class="legend-val">12%</text>
+          <text x="105" y="9" text-anchor="end" class="legend-val">13%</text>
         </g>
       
         <g transform="translate(155, 300)">
           <rect width="10" height="10" rx="3" fill="#818cf8" />
           <text x="16" y="9" class="legend-key">Thursday</text>
-          <text x="105" y="9" text-anchor="end" class="legend-val">12%</text>
+          <text x="105" y="9" text-anchor="end" class="legend-val">14%</text>
         </g>
       
         <g transform="translate(30, 320)">
           <rect width="10" height="10" rx="3" fill="#a78bfa" />
           <text x="16" y="9" class="legend-key">Friday</text>
-          <text x="105" y="9" text-anchor="end" class="legend-val">15%</text>
+          <text x="105" y="9" text-anchor="end" class="legend-val">14%</text>
         </g>
       
         <g transform="translate(155, 320)">
           <rect width="10" height="10" rx="3" fill="#fb7185" />
           <text x="16" y="9" class="legend-key">Saturday</text>
-          <text x="105" y="9" text-anchor="end" class="legend-val">19%</text>
+          <text x="105" y="9" text-anchor="end" class="legend-val">17%</text>
         </g>
       
         <g transform="translate(30, 340)">
@@ -225,7 +225,7 @@
       
       <g transform="translate(30, 110)">
          <text class="chart-sub" y="0">Avg / Day</text>
-         <text class="chart-value" y="25" font-size="20">15.5</text>
+         <text class="chart-value" y="25" font-size="20">16.5</text>
          
          <text class="chart-sub" y="60">Most Active</text>
          <text class="chart-value" y="85" font-size="20" fill="#fb7185">Saturday</text>
@@ -252,13 +252,13 @@
         </line>
       
         <line x1="237.0" y1="180.0" 
-              x2="256.4" y2="168.8" 
+              x2="255.9" y2="169.1" 
               stroke="url(#grad-night)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.12s">
         </line>
       
         <line x1="243.0" y1="194.5" 
-              x2="292.3" y2="181.3" 
+              x2="292.8" y2="181.1" 
               stroke="url(#grad-night)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.15s">
         </line>
@@ -270,85 +270,85 @@
         </line>
       
         <line x1="243.0" y1="225.5" 
-              x2="292.0" y2="238.7" 
+              x2="291.8" y2="238.6" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.21s">
         </line>
       
         <line x1="237.0" y1="240.0" 
-              x2="273.5" y2="261.1" 
+              x2="274.1" y2="261.4" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.24s">
         </line>
       
         <line x1="227.4" y1="252.4" 
-              x2="253.7" y2="278.7" 
+              x2="254.0" y2="279.0" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.27s">
         </line>
       
         <line x1="215.0" y1="262.0" 
-              x2="236.6" y2="299.3" 
+              x2="235.8" y2="298.1" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.3s">
         </line>
       
         <line x1="200.5" y1="268.0" 
-              x2="212.2" y2="311.5" 
+              x2="211.8" y2="310.0" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.32999999999999996s">
         </line>
       
         <line x1="185.0" y1="270.0" 
-              x2="185.0" y2="316.0" 
+              x2="185.0" y2="315.2" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.36s">
         </line>
       
         <line x1="169.5" y1="268.0" 
-              x2="160.7" y2="300.8" 
+              x2="161.0" y2="299.7" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.39s">
         </line>
       
         <line x1="155.0" y1="262.0" 
-              x2="139.1" y2="289.6" 
+              x2="139.7" y2="288.5" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.42s">
         </line>
       
         <line x1="142.6" y1="252.4" 
-              x2="121.0" y2="274.0" 
+              x2="120.5" y2="274.5" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.44999999999999996s">
         </line>
       
         <line x1="133.0" y1="240.0" 
-              x2="102.3" y2="257.8" 
+              x2="102.1" y2="257.9" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.48s">
         </line>
       
         <line x1="127.0" y1="225.5" 
-              x2="94.4" y2="234.3" 
+              x2="93.8" y2="234.4" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.51s">
         </line>
       
         <line x1="125.0" y1="210.0" 
-              x2="90.5" y2="210.0" 
+              x2="89.6" y2="210.0" 
               stroke="url(#grad-day)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.54s">
         </line>
       
         <line x1="127.0" y1="194.5" 
-              x2="101.1" y2="187.5" 
+              x2="100.6" y2="187.4" 
               stroke="url(#grad-night)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.57s">
         </line>
       
         <line x1="133.0" y1="180.0" 
-              x2="123.7" y2="174.6" 
+              x2="122.7" y2="174.0" 
               stroke="url(#grad-night)" stroke-width="5" stroke-linecap="round" 
               class="bar-anim" style="animation-delay: 0.6s">
         </line>
